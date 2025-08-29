@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://i.postimg.cc/9fqYVvxh/logo.png" type="image/x-icon">
+    <!-- Boxicons CSS -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <main>
+        <aside class="sidebar " data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img src="https://i.postimg.cc/T1NGdSsv/me-2-removebg-preview.png" alt="avatar" width="80">
+                </figure>
+
+                <div class="info-content">
+                    <h1 class="name" title="Richard Hanrick">Mohit Raj</h1>
+                    <p class="title">VIDEO EDITOR</p>
+                </div>
+
+                <button class="info-more-btn" data-sidebar-btn>
+                    <span>Show Contacts</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info-more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+
+                            <a href="mailto:richard@example.com" class="contact-link">hardikksays@gmail.com</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+
+                            <a href="tel:+12133522795" class="contact-link">+918969750050</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Birthday</p>
+
+                            <time datetime="1982-06-23">25/12/2005</time>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+
+                            <address> patna,bihar</address>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+
+                <ul class="social-list">
+
+                    <div class="btn-box">
+                        <a href="./CV.pdf" class="btn" target="_blank" title="Download CV">
+                            <ion-icon name="download-outline" style="font-size: 35px;"></ion-icon>
+                        </a>
+                    </div>
+
+                    <!-- WhatsApp -->
+                    <li class="social-item">
+                        <a href="#" onclick="redirectToWhatsApp()" target="_blank" title="WhatsApp">
+                            <i class="bx bxl-whatsapp" style="font-size: 32px; color: green;"></i>
+                        </a>
+                    </li>
+
+
+                    <!-- LinkedIn -->
+                    <li class="social-item">
+                        <a href="https://www.linkedin.com/in/abhinash-kumar-833b82331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            class="social-link" target="_blank" title="LinkedIn">
+                            <ion-icon name="logo-linkedin" style="font-size: 32px; color: #0077B5;"></ion-icon>
+                        </a>
+                    </li>
+
+                    <!-- Instagram -->
+                    <li class="social-item">
+                        <a href="https://www.instagram.com/_hxrdikchandrx_/?next=%2F" class="social-link"
+                            target="_blank" title="Instagram">
+                            <ion-icon name="logo-instagram" style="font-size: 32px; color: #E1306C;"></ion-icon>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+                </ul>
+            </nav>
+
+            <article class="about active" data-page="about">
+                <header>
+                    <h2 class="h2 article-title">About me</h2>
+                </header>
+
+                <section class="about-text">
+                    <p>I’m a Video Editor and Basic Graphic Designer with 2.5 years of experience. I specialize in
+                        creating visually compelling content that combines creativity with functionality. My expertise
+                        lies in editing videos that engage audiences and designing graphics that are clean, modern, and
+                        impactful.</p>
+                    <p>I bring a strong sense of storytelling and design aesthetics to every project, ensuring that the
+                        final output not only looks professional but also effectively communicates the brand’s identity.
+                        With hands-on experience across diverse projects and clients, I focus on delivering work that is
+                        both high-quality and audience-driven.</p>
+                    <p>aim is to deliver designs and edits that bring your brand’s message and identity to life in the
+                        most impactful and creative way. Over the years, I’ve worked on multiple projects for different
+                        brands and clients, helping them enhance their visual presence.</p>
+
+                </section>
+
+                <section class="service">
+                    <h3 class="h3 service-title">What I'm doing</h3>
+
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/PrrKvPJH/montage.png" alt="icon" width="40">
+
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Video Editing</h4>
+                                <p class="service-item-text"> Professional editing that makes videos engaging, polished,
+                                    and audience-ready.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/QCW8fXxd/particles.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Particle Effects</h4>
+                                <p class="service-item-text"> Creative use of particle effects to make visuals more
+                                    dynamic and eye-catching.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/fT8sYtvf/Basic-Animation-Graphic-Design.png" alt="icon"
+                                    width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Basic Animation & Graphic Design</h4>
+                                <p class="service-item-text"> Clean, modern, and impactful designs with simple yet
+                                    effective animations.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/wTj8xxdy/Thumbnail-Making.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Thumbnail Making</h4>
+                                <p class="service-item-text"> High-quality and attention-grabbing thumbnails that boost
+                                    clicks and visibility and also design UI/UX.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="testimonials">
+                    <h3 class="h3 testimonials-title">Testimonials</h3>
+
+                    <ul class="testimonials-list has-scrollbar">
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="https://i.postimg.cc/zGDHfn3G/avatar-1.png" alt="avatar"
+                                        data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>Amit Verma</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p> 14 June, 2023
+                                        "Hardikk was hired to edit our promotional video. The final output was smooth,
+                                        engaging, and visually stunning. His sense of timing and creativity received a
+                                        lot of praise from our team and audience. We were extremely satisfied with the
+                                        results."</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="https://i.postimg.cc/DwY0yHtx/avatar-2.png" alt="avatar"
+                                        data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>Neha Sharma</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p> 14 June, 2023
+                                        "Working with Hardikk has been an amazing experience. His attention to detail in
+                                        video editing and graphic design truly stands out. He delivered everything on
+                                        time, communicated clearly, and made the whole process super smooth."</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="https://i.postimg.cc/J0BZxcmZ/avatar.png" alt="avatar"
+                                        data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>Soul aman – YouTube
+                                    Creator</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p> 14 June, 2023
+                                        "Working with Hardikk on my YouTube videos has been a game changer. His edits
+                                        are clean, engaging, and keep the audience hooked. The thumbnails he designed
+                                        boosted my click-through rate significantly. Truly professional and creative."
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="https://i.postimg.cc/JzBWVhW4/my-avatar.png" alt="avatar"
+                                        data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>deepakstyle – Instagram
+                                    Influencer</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>14 June, 2023
+                                        "Hardikk helped me with reels and content editing for my Instagram page. His
+                                        sense of trends and design made my posts look premium and stand out. The
+                                        thumbnails and graphics he created got amazing responses from my audience."</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <div class="modal-container " data-modal-container>
+                    <div class="overlay " data-overlay></div>
+
+                    <section class="testimonials-modal">
+                        <button class="modal-close-btn" data-modal-close-btn><ion-icon
+                                name="close-outline"></ion-icon></button>
+
+                        <div class="modal-img-wrapper">
+                            <figure class="modal-avatar-box">
+                                <img src="https://i.postimg.cc/zGDHfn3G/avatar-1.png" alt="Daniel Lewis" width="80"
+                                    data-modal-img>
+                            </figure>
+
+                            <img src="https://i.postimg.cc/mZ00RwX7/icon-quote.png" alt="quote icon">
+                        </div>
+
+                        <!-- <div class="modal-content">
+                            <h4 class="h3 modal-title" data-modal-title>Daniel Lewis.</h4>
+                            <time datetime="2023-06-14">14 June, 2023</time>
+
+                            <div class="modal-text" data-modal-text>
+                                <p>Richard was hired to create a corporate identity. It's modern, clean and with a
+                                    beautiful design that got a lot of praises from colleagues and visitors. We were
+                                    very pleased with the work done. He has a lot of experience and is very concerned
+                                    about the needs of client.</p>
+                            </div>
+                        </div> -->
+                    </section>
+                </div>
+
+                <section class="clients">
+                    <h3 class="h3 clients-title">PREVIOUS PROJECTS</h3>
+
+                    <ul class="clients-list has-scrollbar">
+                        <li class="clients-item">
+                            <a href="#"><img src="https://i.postimg.cc/NMhFZJL4/banner-SM.jpg" width="200" height="200"
+                                    alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="https://i.postimg.cc/BZDjhvHT/SHOES-GRAPHIC.webp" width="200"
+                                    height="200" alt="logo"></a>
+                        </li>
+                        <li class="clients-item">
+                            <a href="#"><img src="https://i.postimg.cc/C5137YY6/yt-THUMBNAIL.jpg" width="200"
+                                    height="200" alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="https://i.postimg.cc/5ysx9n9D/YT-thumbnail-2.jpg" width="200"
+                                    height="200" alt="logo"></a>
+                        </li>
+                        <li class="clients-item">
+                            <iframe src="https://drive.google.com/file/d/1btlUP0zL8XRO5lDCjHISumviZ14IDvi6/preview"
+                                width="200" height="200" allow="autoplay">
+                            </iframe>
+
+
+                        </li>
+
+
+                        <li class="clients-item">
+                            <iframe src="https://drive.google.com/file/d/1uIzi-IFr_zPMORukdwI5uHibBmrHUKzg/preview"
+                                width="200" height="200" allow="autoplay"></iframe>
+                        </li>
+
+                        <li class="clients-item">
+                            <iframe src="https://drive.google.com/file/d/1Kj-ggrBoJyhl0llUQ14Enq3dDkqoEyYH/preview"
+                                width="200" height="200" allow="autoplay"></iframe>
+                        </li>
+                    </ul>
+                </section>
+
+            </article>
+
+            <article class="resume " data-page="resume">
+                <header>
+                    <h2 class="h2 article-title">Resume</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Education</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Commerce (+2)</h4>
+                            <span>2024 - 2026</span>
+                            <p class="timeline-text">
+                                During my Commerce +2 studies, I developed a strong foundation in subjects like
+                                Accounting, Business Studies, Economics, and Entrepreneurship. These subjects helped me
+                                understand core business principles, financial systems, and market behavior. I also
+                                improved my analytical thinking, problem-solving, and communication skills, which play a
+                                key role in both business and creative fields.
+                            </p>
+
+
+                            <!-- <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">New York Academy of Art</h4>
+                            <span>2006 - 2007</span>
+                            <p class="timeline-text">I chose my master degree in technology. There I deepened my
+                                knowledge, enhanced my skills in the area and learnt how to increase my career prospects
+                                in a competitive job market.</p>
+                        </li> -->
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">NEW ERA PUBLIC SCHOOL, PATNA 27</h4>
+                            <span>2022 - 2024</span>
+                            <p class="timeline-text">
+                                During my time at New Era Public School, I built a strong foundation in core academic
+                                subjects and discovered my passion for creative media. It was here that I began
+                                exploring video editing, learning how to craft engaging and polished visual content.
+                                This early start allowed me to develop essential editing skills and sparked my interest
+                                in the world of multimedia and digital storytelling.
+                            </p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Experience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">video editing & colour grading</h4>
+                            <span>05/2022 - 01/2025</span>
+                            <p class="timeline-text">Edited reels, vlogs, and cinematic videos for YouTubers and
+                                Instagram influencers.
+                                Specialized in fast-paced cuts, trending transitions, color grading,
+                                and sound sync.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">YouTube Vlog Editing – (for Lifestyle Creator)</h4>
+                            <span>2022-2025 present</span>
+                            <p class="timeline-text">I create and develop visual concepts that align with the project's
+                                goals and objectives, supervising the design process and managing timelines and budgets
+                                for design projects.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">INstagram Reels & Shorts – (for TECH Influencer)</h4>
+                            <span>2022-2025 present </span>
+                            <p class="timeline-text">Created high-energy, trend-based reels using sync cuts, beat
+                                matching, and motion graphics. Consistently delivered content that
+                                performed well in reach and engagement.
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="skill">
+                    <h3 class="h3 skills-title">My Skills</h3>
+
+                    <ul class="skills-list content-card">
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Video Editing</h5>
+                                <data value="80">90%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">GRAPHIC DESIGNING</h5>
+                                <data value="50%"></data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 70%;"></div>
+                            </div>
+                        </li>
+
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Colour grading</h5>
+                                <data value="70">80%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 70%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Adobe Premiere Pro</h5>
+                                <data value="90">90%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 90%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Davinci & After Effect</h5>
+                                <data value="50">80%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 50%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+
+
+
+            <div class="filter-select-box">
+                <button class="filter-select " data-select>
+                    <div class="select-value" data-select-value>Select Category</div>
+
+                    <div class="select-icon">
+                        <ion-icon name="chevron-down"></ion-icon>
+                    </div>
+                </button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+    </main>
+
+    <script src="main.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
